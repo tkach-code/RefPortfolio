@@ -34,12 +34,33 @@ const projects = [
 const demos = [
     {
         id: 'receiptkit',
-        name: 'ReceiptKit',
+        name: 'Receipt Kit',
         title: 'Receipt Kit demo application',
         description: 'Take unstructured input data, extract useful information from images, analyze it, make it searchable, and then use AI for reasoning over that data.',
         code: 'https://github.com/tkach-code/ReceiptKit',
+        live: 'https://youtu.be/0bWaCTP6mGo',
         image: 'img/demo/receiptkit.png',
         imageAlt: 'ReceiptKit demo application'
+    },
+    {
+        id: 'customerssearch',
+        name: 'Customers Search',
+        title: 'Customers search demo application',
+        description: 'From Slow Search to Scalable Search: What 9 Versions Taught Me.',
+        code: 'https://github.com/tkach-code/CustomersSearch',
+        live: 'https://youtu.be/wjQIiZQoyYU',
+        image: 'img/demo/customerssearch.png',
+        imageAlt: 'Customers search demo application'
+    },
+    {
+        id: 'certificateauthentication',
+        name: 'Certificate Authentication',
+        title: 'Certificate authentication demo application',
+        description: 'I always wondered how certificate authentication works, so I built a full demo to understand it end to end.',
+        code: 'https://github.com/tkach-code/CertificateAuthenticationDemo',
+        live: 'https://youtu.be/WWGuufumk0U',
+        image: 'img/demo/certificateauthentication.png',
+        imageAlt: 'Certificate authentication application'
     },    
 ];
 
@@ -69,6 +90,35 @@ function renderProjects() {
     gallery.replaceChildren(fragment);
 }
 
+function renderDemos() {
+    const gallery = app.querySelector('.gallery');
+    const tile = document.getElementById('demo-tile');
+    if (!gallery || !tile) return;
+
+    const fragment = document.createDocumentFragment();
+    demos.forEach(demo => {
+        const node = tile.content.cloneNode(true);
+        const article = node.querySelector('.project');
+        const preview = node.querySelector('.preview');
+        const code = node.querySelector('.code');
+        const live = node.querySelector('.live');
+
+        article.id = demo.id;
+        node.querySelector('.name').textContent = demo.name;
+        node.querySelector('.description').textContent = demo.description;
+        preview.src = demo.image;
+        preview.alt = demo.imageAlt;
+        code.href = demo.code;
+        if (demo.live) {
+            live.href = demo.live;
+        } else {
+            live.remove();
+        }
+        fragment.append(node);
+    });
+    gallery.replaceChildren(fragment);
+}
+
 function render() {
     const path = location.pathname.replace(/\/+$/, '') || '/';
     const route = findRoute(path);
@@ -76,6 +126,7 @@ function render() {
 
     app.replaceChildren(template.content.cloneNode(true));
     if (route && route.template === 'home') renderProjects();
+    if (route && route.template === 'demo') renderDemos();
     document.title = `${app.querySelector('h1').textContent} | My Portfolio`;
 
     document.querySelectorAll('nav a[data-link]').forEach(link => {
