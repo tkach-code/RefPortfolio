@@ -16,7 +16,8 @@
         <a href="/" data-link aria-current="page">1:projects</a>
         <a href="/demo" data-link>2:demo</a>
         <a href="/about" data-link>3:about</a>
-        <a href="/contact" data-link>4:contact</a>
+        <a href="/history" data-link>4:history</a>
+        <a href="/contact" data-link>5:contact</a>
       </nav>
       <div class="status">
         <span class="location">Madrid, ES</span>
@@ -55,6 +56,10 @@
             <img src="img/icon-about.svg" alt="">
             About
           </a>
+          <a href="/history" data-link>
+            <img src="img/icon-history.svg" alt="">
+            History
+          </a>
           <a href="/contact" data-link>
             <img src="img/icon-contact.svg" alt="">
             Contact
@@ -87,7 +92,8 @@
         <a href="/" data-link aria-current="page">1:projects</a>
         <a href="/demo" data-link>2:demo</a>
         <a href="/about" data-link>3:about</a>
-        <a href="/contact" data-link>4:contact</a>
+        <a href="/history" data-link>4:history</a>
+        <a href="/contact" data-link>5:contact</a>
       </nav>
       <span class="domain">andrii.tkach.dev</span>
     </footer>
@@ -158,6 +164,28 @@
         <p>My focus is distributed systems, backend architecture and cloud platforms.</p>
         <p>Dotnet / Azure / Kubernetes</p>
       </section>
+    </template>
+
+    <template id="history">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="prompt">&gt; history</span>
+          <h1>Previous assignments<span class="cursor"></span></h1>
+        </div>
+      </section>
+      <section class="gallery" aria-label="History"></section>
+    </template>
+
+    <template id="history-tile">
+      <article class="project assignment">
+        <h2>
+          <img class="cube" src="img/cube.svg" alt="">
+          <span class="name"></span>
+        </h2>
+        <p class="company"></p>
+        <p class="period"></p>
+        <p class="description"></p>
+      </article>
     </template>
 
     <template id="contact">

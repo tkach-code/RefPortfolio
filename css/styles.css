@@ -375,6 +375,30 @@ h1 {
   aspect-ratio: 364 / 96;
 }
 
+.assignment .company,
+.assignment .period {
+  margin: 0;
+  color: var(--accent);
+  font-size: 13px;
+}
+
+.assignment .period {
+  margin-top: 2px;
+}
+
+.assignment .description {
+  position: static;
+  inset: auto;
+  display: block;
+  margin: 8px 0 0;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
 @media (min-width: 1101px) {
   .project .preview-wrap img {
     aspect-ratio: 1.5 / 1;
