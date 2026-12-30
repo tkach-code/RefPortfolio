@@ -72,10 +72,9 @@
           <a href="https://www.youtube.com/@andtkach" aria-label="YouTube">
             <img src="img/youtube.svg" alt="">
           </a>
-          <!-- Add your LinkedIn URL here. -->
-          <a href="#" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/andriitkach" aria-label="LinkedIn">
             <img src="img/linkedin.svg" alt="">
-          </a>
+          </a>          
         </div>
       </aside>
 
@@ -156,13 +155,38 @@
       <section class="hero">
         <div class="hero-copy">
           <span class="prompt">&gt; whoami</span>
-          <h1>About me<span class="cursor">▌</span></h1>
+          <h1>About me<span class="cursor"></span></h1>
         </div>
       </section>
       <section class="panel">
-        <p>I am a software engineer with some experience building reliable software systems.</p>
-        <p>My focus is distributed systems, backend architecture and cloud platforms.</p>
-        <p>Dotnet / Azure / Kubernetes</p>
+        <ul class="tags" aria-label="Technologies">
+          <li>Software Engineer</li>
+          <li>Distributed Systems</li>
+          <li>.NET</li>
+          <li>Azure</li>
+          <li>Kubernetes</li>
+          <li>Backend Architecture</li>
+          <li>Cloud Platforms</li>
+          <li>Data-Intensive Systems</li>
+        </ul>
+        <p>I'm a Staff Software Engineer with 20+ years of experience building software systems across financial services, healthcare, and other domains.</p>
+        <p>I enjoy working on problems where the solution isn't already defined: understanding the constraints, evaluating alternatives, designing the architecture, implementing it, and seeing how it behaves in production.</p>
+        <p>My recent work focuses on distributed systems, backend architecture, large-scale data processing, cloud platforms, and production reliability.</p>
+        <p>Some examples of problems I've worked on:</p>
+        <ul>
+          <li>Event-driven migration of ~7 million customer records while maintaining data consistency</li>
+          <li>Reporting over 5–10 million records, reducing generation time from 2+ hours to 10–20 minutes</li>
+          <li>Distributed processing with at-least-once delivery, idempotency, Inbox/Outbox, and partial-failure handling</li>
+          <li>Greenfield design and implementation of 10+ backend services for a healthcare platform serving hundreds of thousands of users</li>
+          <li>Legacy modernization and event-driven integration with performance improvements of up to 10×</li>
+        </ul>
+        <p>My main stack is C#/.NET and Microsoft Azure, with experience across Kubernetes, Terraform, messaging, SQL/NoSQL databases, observability, CI/CD, and modern cloud infrastructure.</p>
+        <p>I'm particularly interested in distributed systems, data-intensive applications, search, AI-assisted software engineering, and practical applications of AI to business problems. I enjoy technical leadership, architecture discussions, mentoring, and sharing knowledge, while remaining a hands-on software engineer.</p>
+        <p class="cv">
+          <a class="cv-btn" href="cv/AndriiTkach_CV.pdf" aria-label="Download CV">
+            <img src="img/download.svg" alt="">
+          </a>
+        </p>
       </section>
     </template>
 
@@ -174,6 +198,11 @@
         </div>
       </section>
       <section class="gallery" aria-label="History"></section>
+      <p class="cv">
+        <a class="cv-btn" href="cv/AndriiTkach_CV.pdf" aria-label="Download CV">
+          <img src="img/download.svg" alt="">
+        </a>
+      </p>
     </template>
 
     <template id="history-tile">
