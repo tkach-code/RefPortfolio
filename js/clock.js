@@ -25,5 +25,5 @@
   }
 
   tick();
-  setInterval(tick, 300);
+  setInterval(tick, 333);
 })();
