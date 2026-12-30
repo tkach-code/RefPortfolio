@@ -2,8 +2,9 @@ const app = document.querySelector('#app');
 
 const routes = [
     { key: '1', path: '/', template: 'home' },
-    { key: '2', path: '/about', template: 'about' },
-    { key: '3', path: '/contact', template: 'contact' }
+    { key: '2', path: '/demo', template: 'demo' },
+    { key: '3', path: '/about', template: 'about' },
+    { key: '4', path: '/contact', template: 'contact' }
 ];
 
 const projects = [
@@ -27,7 +28,19 @@ const projects = [
         url: 'https://github.com/tkach-code/RefPlatform',
         image: 'img/proj/refplatform.png',
         imageAlt: 'AWS Kubernetes platform'
-    }
+    },
+];
+
+const demos = [
+    {
+        id: 'receiptkit',
+        name: 'ReceiptKit',
+        title: 'Receipt Kit demo application',
+        description: 'Take unstructured input data, extract useful information from images, analyze it, make it searchable, and then use AI for reasoning over that data.',
+        code: 'https://github.com/tkach-code/ReceiptKit',
+        image: 'img/demo/receiptkit.png',
+        imageAlt: 'ReceiptKit demo application'
+    },    
 ];
 
 function findRoute(path) {
