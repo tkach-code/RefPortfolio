@@ -263,7 +263,7 @@ main {
   justify-content: flex-end;
   align-items: center;
   padding: 24px 32px 24px 28px;
-  background-image: linear-gradient(90deg, transparent 38%, rgba(1, 11, 30, 0.55) 62%, #010b1e 88%), url(../img/banner.png);
+  background-image: linear-gradient(90deg, transparent 38%, rgba(1, 11, 30, 0.55) 62%, #010b1e 88%), url(../img/banner.jpg?v=banner1);
   background-size: cover;
   background-position: left center;
 }
@@ -488,7 +488,6 @@ main .hero + .panel {
 .contact {
   display: flex;
   flex-direction: column;
-  gap: 16px;
   padding: 0;
   overflow: hidden;
 }
@@ -496,45 +495,42 @@ main .hero + .panel {
 .contact .map {
   position: relative;
   min-height: 320px;
+  aspect-ratio: 16 / 9;
   flex: 1;
-  background: #010b1e url(../img/spain-map.jpg) center / cover no-repeat;
-}
-
-.contact .pin {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 28px;
-  height: 28px;
-  transform: translate(-50%, -100%);
-}
-
-.contact .place {
-  position: absolute;
-  left: 50%;
-  top: calc(50% + 8px);
-  margin: 0;
-  transform: translateX(-50%);
-  color: var(--accent);
-  font-size: 13px;
+  background: #010b1e url(../img/map.jpg?v=map1) center / cover no-repeat;
 }
 
 .contact .contact-links {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
-  gap: 18px;
+  gap: 12px;
   margin: 0;
-  padding: 0 24px 20px;
+  padding: 0;
   list-style: none;
-}
-
-.contact .contact-links li + li {
-  margin-top: 0;
 }
 
 .contact-links a {
   display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #1b4d6e;
+  border-radius: 8px;
+  background: rgba(1, 11, 30, 0.78);
+}
+
+.contact-links a:hover {
+  border-color: var(--accent);
+}
+
+.contact-links .cv-btn {
+  padding: 0;
 }
 
 .contact-links img {
@@ -645,7 +641,7 @@ footer {
     padding: 12px;
     align-items: flex-end;
     justify-content: flex-start;
-    background-image: linear-gradient(0deg, #010b1e 0%, transparent 85%), url(../img/banner.png);
+    background-image: linear-gradient(0deg, #010b1e 0%, transparent 85%), url(../img/banner.jpg?v=banner1);
   }
 
   .hero-copy {
