@@ -379,15 +379,23 @@ h1 {
   aspect-ratio: 364 / 96;
 }
 
-.assignment .company,
-.assignment .period {
+.assignment .meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
   margin: 0;
   color: var(--accent);
   font-size: 13px;
 }
 
+.assignment .company {
+  min-width: 0;
+}
+
 .assignment .period {
-  margin-top: 2px;
+  flex-shrink: 0;
+  text-align: right;
 }
 
 .assignment .description {
@@ -473,6 +481,63 @@ main .hero + .panel {
 }
 
 .cv-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.contact .map {
+  position: relative;
+  min-height: 320px;
+  flex: 1;
+  background: #010b1e url(../img/spain-map.jpg) center / cover no-repeat;
+}
+
+.contact .pin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  transform: translate(-50%, -100%);
+}
+
+.contact .place {
+  position: absolute;
+  left: 50%;
+  top: calc(50% + 8px);
+  margin: 0;
+  transform: translateX(-50%);
+  color: var(--accent);
+  font-size: 13px;
+}
+
+.contact .contact-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin: 0;
+  padding: 0 24px 20px;
+  list-style: none;
+}
+
+.contact .contact-links li + li {
+  margin-top: 0;
+}
+
+.contact-links a {
+  display: flex;
+}
+
+.contact-links img {
   width: 20px;
   height: 20px;
 }
