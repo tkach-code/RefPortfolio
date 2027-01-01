@@ -218,7 +218,7 @@ function renderHistory() {
 }
 
 function render() {
-    const path = location.pathname.replace(/\/+$/, '') || '/';
+    const path = location.hash.slice(1).replace(/\/+$/, '') || '/';
     const route = findRoute(path);
     const template = document.getElementById(route ? route.template : 'not-found');
 
@@ -229,13 +229,13 @@ function render() {
     document.title = `${app.querySelector('h1').textContent} | My Portfolio`;
 
     document.querySelectorAll('nav a[data-link]').forEach(link => {
-        if (link.pathname === path) link.setAttribute('aria-current', 'page');
+        if (link.hash === `#${path}`) link.setAttribute('aria-current', 'page');
         else link.removeAttribute('aria-current');
     });
 }
 
 function navigate(path) {
-    if (path !== location.pathname) history.pushState(null, '', path);
+    if (`#${path}` !== location.hash) history.pushState(null, '', `#${path}`);
     render();
     window.scrollTo(0, 0);
     app.focus({ preventScroll: true });
@@ -246,10 +246,11 @@ document.addEventListener('click', event => {
     if (!link || event.defaultPrevented || event.button !== 0 ||
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||
         (link.target && link.target !== '_self') || link.hasAttribute('download') ||
-        link.origin !== location.origin || link.hash || link.search) return;
+        link.origin !== location.origin || link.pathname !== location.pathname ||
+        link.search !== location.search || !link.hash.startsWith('#/')) return;
 
     event.preventDefault();
-    navigate(link.pathname);
+    navigate(link.hash.slice(1));
 });
 
 document.addEventListener('keydown', event => {
@@ -267,5 +268,5 @@ document.addEventListener('keydown', event => {
     navigate(route.path);
 });
 
-window.addEventListener('popstate', render);
+window.addEventListener('hashchange', render);
 render();

@@ -1,6 +1,6 @@
 # Portfolio website
 
-Requires Docker Compose v2 and GNU Make. Run these commands from PowerShell on Windows or a Linux shell.
+Requires Docker Compose v2 and GNU Make.
 
 ## Development
 
