@@ -263,7 +263,7 @@ main {
   justify-content: flex-end;
   align-items: center;
   padding: 24px 32px 24px 28px;
-  background-image: linear-gradient(90deg, transparent 38%, rgba(1, 11, 30, 0.55) 62%, #010b1e 88%), url(../img/banner.jpg?v=banner1);
+  background-image: linear-gradient(90deg, transparent 38%, rgba(1, 11, 30, 0.55) 62%, #010b1e 88%), url(../img/banner.jpg);
   background-size: cover;
   background-position: left center;
 }
@@ -493,11 +493,9 @@ main .hero + .panel {
 }
 
 .contact .map {
-  position: relative;
-  min-height: 320px;
-  aspect-ratio: 16 / 9;
+  position: relative;  
   flex: 1;
-  background: #010b1e url(../img/map.jpg?v=map1) center / cover no-repeat;
+  background: #010b1e url(../img/map.jpg) center / cover no-repeat;
 }
 
 .contact .contact-links {
@@ -641,7 +639,7 @@ footer {
     padding: 12px;
     align-items: flex-end;
     justify-content: flex-start;
-    background-image: linear-gradient(0deg, #010b1e 0%, transparent 85%), url(../img/banner.jpg?v=banner1);
+    background-image: linear-gradient(0deg, #010b1e 0%, transparent 85%), url(../img/banner.jpg);
   }
 
   .hero-copy {
