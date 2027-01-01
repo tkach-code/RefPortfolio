@@ -1,0 +1,9 @@
+FROM node:22-alpine
+
+RUN npm install --global browser-sync
+
+WORKDIR /site
+
+EXPOSE 3000
+
+CMD ["browser-sync", "start", "--proxy", "http://nginx", "--files", "index.html,css/**/*,js/**/*,img/**/*,cv/**/*", "--host", "0.0.0.0", "--port", "3000", "--no-open", "--no-ui"]
