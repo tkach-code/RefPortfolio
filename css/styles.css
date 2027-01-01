@@ -91,9 +91,17 @@ footer {
 .topbar nav,
 footer nav {
   display: flex;
+  align-items: center;
+}
+
+.topbar nav ul,
+footer nav ul {
+  display: flex;
   gap: 6px;
   flex-wrap: nowrap;
-  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .topbar nav a,
@@ -206,9 +214,15 @@ footer nav a[aria-current] {
 .sidebar nav {
   border-top: 1px solid #1b4d6e;
   padding-top: 14px;
+}
+
+.sidebar nav ul {
   display: flex;
   flex-direction: column;
   gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .sidebar nav a {
@@ -580,11 +594,13 @@ footer {
   }
 
   .sidebar nav {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
     border: 0;
     padding: 0;
+  }
+
+  .sidebar nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
   }
 
   .social {
